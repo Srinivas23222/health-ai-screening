@@ -1,0 +1,386 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family:
+    Inter,
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    sans-serif;
+
+  background: #f4f7fb;
+  color: #172033;
+}
+
+button {
+  font: inherit;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.screen {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.card,
+.call-card,
+.report-card {
+  width: 100%;
+  background: white;
+  border-radius: 24px;
+  box-shadow:
+    0 20px 60px rgba(0, 0, 0, 0.08);
+}
+
+.start-screen {
+  background:
+    linear-gradient(
+      135deg,
+      #eef5ff,
+      #f8fbff
+    );
+}
+
+.start-screen .card {
+  max-width: 520px;
+  padding: 48px;
+  text-align: center;
+}
+
+.logo {
+  width: 70px;
+  height: 70px;
+  margin: 0 auto 24px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background: #e8f1ff;
+  color: #246bfd;
+
+  font-size: 32px;
+}
+
+h1 {
+  margin-top: 0;
+}
+
+.start-screen p {
+  color: #697386;
+  line-height: 1.7;
+}
+
+.disclaimer,
+.medical-disclaimer {
+  margin: 24px 0;
+  padding: 14px 16px;
+
+  border-radius: 12px;
+
+  background: #fff8e8;
+  color: #745b20;
+
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.primary-button {
+  width: 100%;
+  padding: 16px 22px;
+
+  border: none;
+  border-radius: 14px;
+
+  background: #246bfd;
+  color: white;
+
+  font-weight: 700;
+
+  cursor: pointer;
+}
+
+.primary-button:hover {
+  opacity: 0.9;
+}
+
+.call-screen {
+  align-items: stretch;
+}
+
+.call-card {
+  max-width: 900px;
+  min-height: calc(100vh - 48px);
+
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.call-header {
+  padding: 24px 28px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  border-bottom: 1px solid #edf0f5;
+}
+
+.call-header h1 {
+  margin-bottom: 6px;
+  font-size: 20px;
+}
+
+.call-header span {
+  color: #768096;
+  font-size: 13px;
+}
+
+.online-dot {
+  color: #25a56a;
+}
+
+.conversation {
+  flex: 1;
+  padding: 28px;
+
+  overflow-y: auto;
+}
+
+.message-row {
+  display: flex;
+  margin-bottom: 18px;
+}
+
+.message-row.user {
+  justify-content: flex-end;
+}
+
+.message {
+  max-width: 75%;
+  padding: 15px 18px;
+
+  border-radius: 16px;
+
+  line-height: 1.55;
+}
+
+.message-row.assistant .message {
+  background: #f0f4fa;
+}
+
+.message-row.user .message {
+  background: #246bfd;
+  color: white;
+}
+
+.message-label {
+  margin-bottom: 6px;
+
+  font-size: 11px;
+  font-weight: 700;
+  opacity: 0.65;
+}
+
+.call-controls {
+  padding: 22px 28px;
+
+  border-top: 1px solid #edf0f5;
+
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.recorder {
+  flex: 1;
+  text-align: center;
+}
+
+.record-button,
+.stop-recording-button {
+  padding: 14px 28px;
+
+  border-radius: 999px;
+
+  cursor: pointer;
+}
+
+.record-button {
+  border: 1px solid #246bfd;
+  background: #246bfd;
+  color: white;
+}
+
+.stop-recording-button {
+  border: 1px solid #e05252;
+  background: #fff1f1;
+  color: #c73d3d;
+}
+
+.recording-indicator {
+  margin-top: 8px;
+
+  color: #d33c3c;
+
+  font-size: 13px;
+}
+
+.end-button {
+  padding: 13px 20px;
+
+  border: 1px solid #e05252;
+  border-radius: 12px;
+
+  background: white;
+  color: #c73d3d;
+
+  cursor: pointer;
+}
+
+.processing {
+  flex: 1;
+  color: #697386;
+  text-align: center;
+}
+
+.error-message {
+  margin-bottom: 10px;
+  color: #c73d3d;
+  font-size: 13px;
+}
+
+.report-screen {
+  align-items: flex-start;
+  padding-top: 50px;
+}
+
+.report-card {
+  max-width: 760px;
+  padding: 40px;
+}
+
+.report-header {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+
+  margin-bottom: 30px;
+}
+
+.report-icon {
+  width: 55px;
+  height: 55px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background: #e8f8f0;
+  color: #21915e;
+
+  font-weight: 700;
+  font-size: 24px;
+}
+
+.report-header h1 {
+  margin-bottom: 5px;
+}
+
+.report-header p {
+  margin: 0;
+  color: #768096;
+}
+
+.status-banner {
+  padding: 14px;
+
+  margin-bottom: 28px;
+
+  border-radius: 12px;
+
+  background: #f2f6fb;
+}
+
+.report-card section {
+  padding: 18px 0;
+  border-bottom: 1px solid #edf0f5;
+}
+
+.report-card h2 {
+  margin: 0 0 8px;
+
+  font-size: 14px;
+  color: #657086;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.report-card p {
+  line-height: 1.6;
+}
+
+.report-card ul {
+  margin: 8px 0 0;
+  padding-left: 20px;
+
+  line-height: 1.8;
+}
+
+.two-column {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+
+@media (max-width: 650px) {
+  .screen {
+    padding: 12px;
+  }
+
+  .start-screen .card,
+  .report-card {
+    padding: 25px;
+  }
+
+  .call-card {
+    min-height: calc(100vh - 24px);
+  }
+
+  .message {
+    max-width: 90%;
+  }
+
+  .call-controls {
+    flex-direction: column;
+  }
+
+  .recorder {
+    width: 100%;
+  }
+
+  .end-button {
+    width: 100%;
+  }
+
+  .two-column {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+}
